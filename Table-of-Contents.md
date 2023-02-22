@@ -5,7 +5,7 @@
 
 [3. Game Objective](https://github.com/ttran2001/CatBreakThings/wiki/Game-Objective)
 
-4. Game Synopsis 
+[4. Game Synopsis ](https://github.com/ttran2001/CatBreakThings/wiki/Game-Synopsis)
 
 
 
