@@ -1,7 +1,7 @@
 # Table of Contents 
 [1. Game Overview](https://github.com/ttran2001/CatBreakThings/wiki/Game-Overview)
 
-2. Game Features 
+[2. Game Features](https://github.com/ttran2001/CatBreakThings/wiki/Game-Features)
 3. Game Objective
 4. Game Synopsis 
 
