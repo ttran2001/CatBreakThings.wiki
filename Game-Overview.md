@@ -1,10 +1,11 @@
-# 1.1 Game Overview
+# Game Overview
+## 1.1 Title, Platform, Genre, Rating, Target Market
 * **Title:** Cat Break 
 * **Platform:** PC 
 * **Genre:** Puzzle/Physics/Strategy 
 * **Rating:** E for Everyone 
 * **Target Market:** Casual Gamers
 
-# 1.2 High Concept 
+## 1.2 High Concept 
 Cat Break! is a strategy puzzle game that gives the user to play as a Cat where its main objective is to break things with the puzzle-like limited resources it can find around the house and the law of physics. Players must account for the weight of the items that they stack while also understanding the limited resources such as books, shelves, pillows, and any other items that you can find in a household at each different level. 
 > Experience an adorable cat with mean intentions to break things by building paths with this puzzle-strategy game! You're a smart cat bored while its owners are gone? Get ready to break things!
