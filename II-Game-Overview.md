@@ -1,4 +1,4 @@
-# Game Overview
+# 1 Game Overview
 ## 1.1 Title, Platform, Genre, Rating, Target Market
 * **Title:** Cat Break 
 * **Platform:** PC 
