@@ -12,6 +12,8 @@ Cat Break! is a strategy puzzle game that gives the user to play as a Cat where 
 
 ![0](https://user-images.githubusercontent.com/87620828/220540683-111e6286-43ac-4e4f-8937-5da6f9c3bb67.jpg)
 
+***
+
 # Game Features 
 ## 2.1 Unique Selling Points 
 * Fun for Gamers that loves and can relate to owning a cat 
