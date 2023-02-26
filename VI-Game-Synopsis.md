@@ -1,4 +1,4 @@
-# Game Synopsis 
+# 5 Game Synopsis 
 ## 5.1 Story Setting 
 In the fun puzzle-strategy game "Cat Break!", you are a cat named Orange that watched a Physics lecture that your owner, Emily, had been watching for classes for the past few weeks. When your owner leaves the apartment to go to work, you get bored pretty fast, and since you are still a cat, you have the urge to break things. However, the owner put all the things that you wanted to break high on the shelves because of the amount of time that you had done in the past. Luckily, household items like books, clothes, and boxes that Emily had left around can help Orange's goal. While things seem too easy, Orange remembers that there is Physics involved, and can be difficult if he does not put the items correctly. Strategize with the puzzle-like house items, your surroundings, and the law of physics to get Orange to get his goal. 
 
