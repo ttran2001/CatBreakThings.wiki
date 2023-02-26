@@ -14,7 +14,7 @@ Cat Break! is a strategy puzzle game that gives the user to play as a Cat where 
 
 ***
 
-# Game Features 
+# 2 Game Features 
 ## 2.1 Unique Selling Points 
 * Fun for Gamers that loves and can relate to owning a cat 
 * Original physics-puzzle building cat game
@@ -28,3 +28,8 @@ Cat Break! is a strategy puzzle game that gives the user to play as a Cat where 
 
 ![0](https://user-images.githubusercontent.com/87620828/220540755-5fa71720-dcf7-498c-a77c-80f0ee497782.jpg)
 
+***
+
+
+# 3 Game Objective 
+The objective is to have a player build a bridge/stairway path for the cat by using puzzle-like household items and furniture. The player must also account for physics and the limited resources that are given to them at each level. Players can also use their surroundings on trying to find the best path for the cat to get from point A to point B for their goal to break the item that they deemed as breakable. 
