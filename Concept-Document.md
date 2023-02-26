@@ -1,5 +1,5 @@
 # Content
-[1. Game Overview](https://github.com/ttran2001/CatBreakThings/wiki/Game-Overview)
+[1. Game Overview](https://github.com/ttran2001/CatBreakThings/wiki/Concept-Document#1-game-overview)
 
 [2. Game Features](https://github.com/ttran2001/CatBreakThings/wiki/Game-Features)
 
