@@ -41,3 +41,8 @@ In the fun puzzle-strategy game "Cat Break!", you are a cat named Orange that wa
 
 ## 4.2 Player's Role
 Players take the role of Orange the Cat where they use the puzzle-like household item to build their way across to their goal of the item that they wanted to break. Players must strategize on the way they use their items while accounting for the physics and weight of some items. 
+
+***
+# 5 Platform Requirements 
+* Must be programmed by Unity 
+* Must be designed and programmed for PC/Laptop Only 
