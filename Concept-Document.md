@@ -30,6 +30,8 @@ Cat Break! is a strategy puzzle game that gives the user to play as a Cat whose 
 
 ![0](https://user-images.githubusercontent.com/87620828/220540683-111e6286-43ac-4e4f-8937-5da6f9c3bb67.jpg)
 
+Revision: Given the amount of time and the other classes, I instead just did cardboard boxes rather than making other household items
+
 ***
 
 # 2 Game Features 
@@ -42,6 +44,8 @@ Cat Break! is a strategy puzzle game that gives the user to play as a Cat whose 
 * Puzzle-like cardboard boxes 
 
 ![0](https://user-images.githubusercontent.com/87620828/220540755-5fa71720-dcf7-498c-a77c-80f0ee497782.jpg)
+
+Revision: Only made cardboard boxes for this instead of making other household items because it would have taken longer. 
 
 ***
 
